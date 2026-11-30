@@ -55,10 +55,10 @@ Projects are done in teams of four. Each stage is marked out of 10. The full rul
 
 ### Final Defense - 10 points
 
-- **4** - finished: 2 points for being deployed on a server and reachable by link, 2 for matching what you proposed
-- **4** - tooling and technical depth
-- **2** - answers to technical questions
+- **2** - Deployment and access
+- **2** - Delivered functionality
+- **2** - Experiments and results
+- **2** - Engineering decisions and technical depth
+- **2** - Individual answers
 
-### What "Technical Depth" Means
-
-This is not a race for complexity. A project with clean, well-structured code and a substantial idea behind it loses nothing for skipping function calling, say - *as long as you can explain why you did not need it*. Make that case in your presentation or in your answers to questions, and it counts.
+The first four criteria are shared team points. Deployment is optional, and teams that skip it forgo its two points. See the [final-defense rules](GROUP_PROJECT.md#final-defense-10-points) for the detailed rubric, deadline, and service check.

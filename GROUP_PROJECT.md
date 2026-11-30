@@ -19,6 +19,12 @@ Register your team in the Google table linked in the group chat.
 
 Deadlines and defense dates are announced in the group chat.
 
+### Final Defense Deadline
+
+By **23:59 MSK two calendar days before your defense**, finish your slides and have your demo working. Use the same repository as at the proposal, keep it accessible, and document your experiments and results there.
+
+If you choose to deploy, have the service link and access instructions ready in your project README by the deadline. Keep the service reachable from the deadline through your defense.
+
 ## The Repository
 
 Your work lives in a GitHub repository. Requirements:
@@ -43,13 +49,13 @@ You present the project at both stages. Roughly 20 minutes each:
 | Stage | Presentation | Questions | My comments |
 |---|---|---|---|
 | Project proposal | 10 min | 8 min | 2 min |
-| Final defense | 12 min | 8 min | — |
+| Final defense | 10 min | 8 min | 2 min |
 
-Slight variation is possible.
+The **10-minute presentation limit is strict at the final defense**. You choose the presentation format. A one-slide recap of the idea is enough. Use most of the time to show what you built, the architecture, and your experiments, metrics, and results.
 
 ## Grading
 
-Points **1–8 of each stage are the team's** - everyone on the team gets the same result. The **2 points for answering technical questions are individual**: they are yours alone, and they depend on how you personally answer.
+Each stage awards **8 shared team points** and **2 individual points** based on how each student answers the questions.
 
 ### Project Proposal — 10 points
 
@@ -57,11 +63,17 @@ Points **1–8 of each stage are the team's** - everyone on the team gets the sa
 - **4** — a working MVP: 1 point for running live, 1 for a clean and well-organized repository, 2 for the core LLM feature
 - **2** — answers to technical questions
 
-### Final Defense — 10 points
+### Final Defense (10 points)
 
-- **4** — finished: 2 points for being deployed on a server and reachable by link, 2 for matching what you proposed
-- **4** — tooling and technical depth
-- **2** — answers to technical questions
+| Criterion | Points | What earns the points |
+|---|---:|---|
+| Deployment and access | 2 | 1 point for clear README instructions on how you deployed the service and how to access it by link. 1 point if the service works at a single random check between the submission deadline and your defense. |
+| Delivered functionality | 2 | A working solution to the problem you present. Scope changes are welcome when justified by evidence in the repository. |
+| Experiments and results | 2 | Convincing evidence of how your system performs, documented in the repository. |
+| Engineering decisions and technical depth | 2 | Architectural and technical choices you can justify. |
+| Individual answers | 2 | Your understanding of your project and the course material. |
+
+**Deployment is optional.** A team that skips it forgoes both deployment points and can still defend. You can host the service wherever you like, including on your own machine if it is reachable by link.
 
 ### What "Technical Depth" Means
 
@@ -91,6 +103,8 @@ Four kinds of questions.
 
 **Lecture material.** At the project proposal, everything covered before it. At the final defense, the whole course.
 
+At the final defense, I normally ask each student two questions. Usually one is about the course and one is about the project. I may ask two of either type.
+
 ## Defending Early
 
 You may present either stage ahead of schedule. The range of questions does not shrink if you do:
@@ -104,7 +118,8 @@ Everyone is examined on the same material, whenever they present.
 
 **Every team member attends both the project proposal and the final defense.** The only excuse is a medical one, and it needs a doctor's note.
 
-- **Missed one stage, with a note** — your answers at the stage you did attend set your question score for both. The same result is written twice. This works in either direction: miss the proposal and the final defense covers both; miss the final defense and the proposal covers both.
+- **Missed the proposal for medical reasons** - With a doctor's note, your final-defense Q&A score also counts for the proposal.
+- **Missed the final defense for medical reasons** - Submit your doctor's note to the teaching office for validation and make sure I receive its confirmation. Once your absence is approved, your proposal Q&A score also counts for the final defense.
 - **Missed both stages** — 0 for all question points, automatically. A doctor's note does not change this (keep in mind that you still get the team points).
 - **Attended but did not participate in the presentation** — at most 1 of the 2 question points for that stage, no matter how well you answer.
 
@@ -128,7 +143,6 @@ If you want to do a research project rather than a product, discuss the idea wit
 - [ ] README explains how to launch with Docker
 - [ ] README explains which LLM provider and model you use, and what for
 - [ ] README lists every member's full name and GitHub nickname
-- [ ] Project is deployed and reachable by link *(final defense — optional, see below)*
+- [ ] For the final defense, slides and a working demo are ready by the deadline, and experiments and results are documented in the proposal repository
+- [ ] If claiming deployment points, the service is reachable by link and the README explains deployment and access
 - [ ] Every team member will be present, and every team member will present at least one slide
-
-Deployment is the one item on this list you may deliberately skip. It is worth 2 of the 10 points at the final defense, and if your team decides those 2 points are not worth the effort, that is totally fine.
