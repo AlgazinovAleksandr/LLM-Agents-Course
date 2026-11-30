@@ -33,6 +33,10 @@ env/
 !/demo2-rag/data/ATTRIBUTION.md
 /demo2-rag/data/raw/
 /demo2-rag/storage/
+/demo3-lost-and-found/storage/
+
+# Local project notes
+/GLOSSARY.md
 
 # Editors
 .idea/

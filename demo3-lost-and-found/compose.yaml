@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8502:8501"
+    env_file: .env
+    volumes:
+      - classroom-data:/app/storage
+
+volumes:
+  classroom-data:

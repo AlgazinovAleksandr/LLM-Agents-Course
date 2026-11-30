@@ -1,0 +1,185 @@
+{
+  "people": {
+    "nina": "Nina",
+    "omar": "Omar",
+    "maya": "Maya",
+    "eli": "Eli",
+    "rosa": "Rosa",
+    "ishan": "Ishan",
+    "sara": "Sara",
+    "leo": "Leo",
+    "jules": "Jules",
+    "ada": "Ada"
+  },
+  "reports": [
+    {
+      "id": "L-001",
+      "kind": "lost",
+      "owner": "nina",
+      "note": "Black backpack with a plain round red keyring, last seen near the library.",
+      "photo": "images/red-ring-backpack.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-002",
+      "kind": "lost",
+      "owner": "omar",
+      "note": "Sky-blue metal water bottle with a white moon sticker, left in the gym.",
+      "photo": "images/moon-bottle.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-003",
+      "kind": "lost",
+      "owner": "maya",
+      "note": "Folded yellow umbrella with a black curved handle, left by the lecture hall.",
+      "photo": "images/yellow-umbrella.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-004",
+      "kind": "lost",
+      "owner": "eli",
+      "note": "White wireless earbuds case with a tiny front light, lost in the cafeteria.",
+      "photo": "images/earbuds.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-005",
+      "kind": "lost",
+      "owner": "rosa",
+      "note": "Orange hardcover notebook with a green elastic band, left in room 204.",
+      "photo": "images/orange-notebook.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-006",
+      "kind": "lost",
+      "owner": "ishan",
+      "note": "Dark green knit beanie with a folded cuff, last seen by the main entrance.",
+      "photo": "images/green-beanie.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-007",
+      "kind": "lost",
+      "owner": "sara",
+      "note": "Plum fabric pencil case with a silver zipper, left at the study tables.",
+      "photo": "images/plum-pencil-case.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-008",
+      "kind": "lost",
+      "owner": "leo",
+      "note": "Brown hardshell eyeglasses case, left in the campus shop.",
+      "photo": "images/glasses-case.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-009",
+      "kind": "lost",
+      "owner": "jules",
+      "note": "Turquoise calculator, left near the lab benches.",
+      "photo": "images/turquoise-calculator.jpg",
+      "status": "open"
+    },
+    {
+      "id": "L-010",
+      "kind": "lost",
+      "owner": "ada",
+      "note": "Red insulated lunch bag with black mesh pockets, left in the cafeteria.",
+      "photo": "images/red-lunch-bag.jpg",
+      "status": "open"
+    },
+    {
+      "id": "F-010",
+      "kind": "found",
+      "owner": "jules",
+      "note": "White charger, 65 W USB-C, serial CH-65B, found by the engineering lab.",
+      "status": "open"
+    },
+    {
+      "id": "F-011",
+      "kind": "found",
+      "owner": "sara",
+      "note": "Brass keys with a purple hexagonal tag, found by the music practice rooms.",
+      "status": "open"
+    },
+    {
+      "id": "F-012",
+      "kind": "found",
+      "owner": "omar",
+      "note": "Brown wallet with a triangular brass badge, found by the bike racks.",
+      "status": "open"
+    },
+    {
+      "id": "F-013",
+      "kind": "found",
+      "owner": "leo",
+      "note": "A black backpack with a plain round red keyring, found near the library.",
+      "photo": "images/red-ring-backpack.jpg",
+      "status": "archived"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D-001",
+      "found_id": "F-013",
+      "lost_id": "L-001",
+      "verdict": "rejected",
+      "decided_at": "2026-10-20T13:00:00Z",
+      "reason": "The desk checked a conflicting owner detail."
+    }
+  ],
+  "attachments": [
+    {
+      "label": "Fox bag - keychain visible",
+      "photo": "images/fox-bag-front.jpg"
+    },
+    {
+      "label": "Fox bag - rear view",
+      "photo": "images/fox-bag-back.jpg"
+    },
+    {
+      "label": "Red ring backpack",
+      "photo": "images/red-ring-backpack.jpg"
+    },
+    {
+      "label": "Moon bottle",
+      "photo": "images/moon-bottle.jpg"
+    },
+    {
+      "label": "Yellow umbrella",
+      "photo": "images/yellow-umbrella.jpg"
+    },
+    {
+      "label": "Earbuds",
+      "photo": "images/earbuds.jpg"
+    },
+    {
+      "label": "Orange notebook",
+      "photo": "images/orange-notebook.jpg"
+    },
+    {
+      "label": "Green beanie",
+      "photo": "images/green-beanie.jpg"
+    },
+    {
+      "label": "Plum pencil case",
+      "photo": "images/plum-pencil-case.jpg"
+    },
+    {
+      "label": "Glasses case",
+      "photo": "images/glasses-case.jpg"
+    },
+    {
+      "label": "Turquoise calculator",
+      "photo": "images/turquoise-calculator.jpg"
+    },
+    {
+      "label": "Red lunch bag",
+      "photo": "images/red-lunch-bag.jpg"
+    }
+  ]
+}

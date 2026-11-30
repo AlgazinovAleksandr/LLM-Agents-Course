@@ -1,0 +1,850 @@
+{
+  "label": "Replay \u00b7 Recorded OpenRouter classroom walkthrough",
+  "photos": {
+    "L-001-photo": "images/red-ring-backpack.jpg",
+    "L-002-photo": "images/moon-bottle.jpg",
+    "L-003-photo": "images/yellow-umbrella.jpg",
+    "L-004-photo": "images/earbuds.jpg",
+    "L-005-photo": "images/orange-notebook.jpg",
+    "L-006-photo": "images/green-beanie.jpg",
+    "L-007-photo": "images/plum-pencil-case.jpg",
+    "L-008-photo": "images/glasses-case.jpg",
+    "L-009-photo": "images/turquoise-calculator.jpg",
+    "L-010-photo": "images/red-lunch-bag.jpg",
+    "F-013-photo": "images/red-ring-backpack.jpg",
+    "P-walkthrough-find": "images/fox-bag-front.jpg",
+    "P-walkthrough-follow-up": "images/fox-bag-back.jpg"
+  },
+  "steps": [
+    {
+      "label": "1 \u00b7 Open the desk",
+      "result": null,
+      "events": [],
+      "conversations": [],
+      "messages": {
+        "nina": [],
+        "omar": [],
+        "maya": [],
+        "eli": [],
+        "rosa": [],
+        "ishan": [],
+        "sara": [],
+        "leo": [],
+        "jules": [],
+        "ada": []
+      }
+    },
+    {
+      "label": "2 \u00b7 Maya reports a loss",
+      "result": {
+        "report_id": "L-011",
+        "label": "Black bag",
+        "photo_id": null,
+        "thread_id": "walkthrough-loss",
+        "status": "No match yet",
+        "detail": "",
+        "path": "rules",
+        "candidates": [],
+        "reports": {},
+        "checked_count": 0,
+        "observations": [],
+        "historical": [],
+        "notice": null,
+        "attempts": 0,
+        "tools": 0,
+        "lost_id": "L-011"
+      },
+      "events": [
+        {
+          "event": "Checked found inventory",
+          "role": "inventory",
+          "detail": "0 open opposite report(s)",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Rules complete",
+          "role": "inventory",
+          "detail": "No eligible opposite reports",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Investigation finished",
+          "role": "graph",
+          "detail": "No match yet",
+          "elapsed": 0.01
+        }
+      ],
+      "conversations": [
+        {
+          "id": 2,
+          "owner": "maya",
+          "speaker": "desk",
+          "text": "L-011 \u00b7 Black bag. The desk checked the inventory. There are no open found reports. No match yet. We'll message you here if a possible match turns up.",
+          "report_id": "L-011",
+          "photo_id": null,
+          "event_key": "walkthrough-loss:ack",
+          "created_at": "2026-11-23 23:29:05"
+        }
+      ],
+      "messages": {
+        "nina": [],
+        "omar": [],
+        "maya": [
+          {
+            "id": 1,
+            "owner": "maya",
+            "speaker": "student",
+            "text": "I lost my black bag with a red fox keychain near the library.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:intake",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 2,
+            "owner": "maya",
+            "speaker": "desk",
+            "text": "L-011 \u00b7 Black bag. The desk checked the inventory. There are no open found reports. No match yet. We'll message you here if a possible match turns up.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:ack",
+            "created_at": "2026-11-23 23:29:05"
+          }
+        ],
+        "eli": [],
+        "rosa": [],
+        "ishan": [],
+        "sara": [],
+        "leo": [],
+        "jules": [],
+        "ada": []
+      }
+    },
+    {
+      "label": "3 \u00b7 Leo reports a find, Maya gets a notice",
+      "result": {
+        "report_id": "F-014",
+        "label": "Black bag",
+        "photo_id": "P-walkthrough-find",
+        "thread_id": "walkthrough-find",
+        "status": "Shortlist ready",
+        "detail": "",
+        "path": "semantic",
+        "candidates": [
+          {
+            "report_id": "L-011",
+            "agreements": [
+              {
+                "lost_excerpt": "red fox keychain",
+                "lost_observation_id": null,
+                "found_excerpt": "red fox keychain",
+                "observation_id": "O-P-walkthrough-find-2"
+              }
+            ],
+            "conflicts": [],
+            "staff_decision": null
+          }
+        ],
+        "reports": {
+          "L-001": {
+            "id": "L-001",
+            "kind": "lost",
+            "owner": "nina",
+            "note": "Black backpack with a plain round red keyring, last seen near the library.",
+            "photo_id": "L-001-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Black backpack"
+          },
+          "L-002": {
+            "id": "L-002",
+            "kind": "lost",
+            "owner": "omar",
+            "note": "Sky-blue metal water bottle with a white moon sticker, left in the gym.",
+            "photo_id": "L-002-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Water bottle"
+          },
+          "L-003": {
+            "id": "L-003",
+            "kind": "lost",
+            "owner": "maya",
+            "note": "Folded yellow umbrella with a black curved handle, left by the lecture hall.",
+            "photo_id": "L-003-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Yellow umbrella"
+          },
+          "L-004": {
+            "id": "L-004",
+            "kind": "lost",
+            "owner": "eli",
+            "note": "White wireless earbuds case with a tiny front light, lost in the cafeteria.",
+            "photo_id": "L-004-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Earbuds case"
+          },
+          "L-005": {
+            "id": "L-005",
+            "kind": "lost",
+            "owner": "rosa",
+            "note": "Orange hardcover notebook with a green elastic band, left in room 204.",
+            "photo_id": "L-005-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Notebook"
+          },
+          "L-006": {
+            "id": "L-006",
+            "kind": "lost",
+            "owner": "ishan",
+            "note": "Dark green knit beanie with a folded cuff, last seen by the main entrance.",
+            "photo_id": "L-006-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Beanie"
+          },
+          "L-007": {
+            "id": "L-007",
+            "kind": "lost",
+            "owner": "sara",
+            "note": "Plum fabric pencil case with a silver zipper, left at the study tables.",
+            "photo_id": "L-007-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Pencil case"
+          },
+          "L-008": {
+            "id": "L-008",
+            "kind": "lost",
+            "owner": "leo",
+            "note": "Brown hardshell eyeglasses case, left in the campus shop.",
+            "photo_id": "L-008-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Unspecified item"
+          },
+          "L-009": {
+            "id": "L-009",
+            "kind": "lost",
+            "owner": "jules",
+            "note": "Turquoise calculator, left near the lab benches.",
+            "photo_id": "L-009-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Turquoise calculator"
+          },
+          "L-010": {
+            "id": "L-010",
+            "kind": "lost",
+            "owner": "ada",
+            "note": "Red insulated lunch bag with black mesh pockets, left in the cafeteria.",
+            "photo_id": "L-010-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Lunch bag"
+          },
+          "L-011": {
+            "id": "L-011",
+            "kind": "lost",
+            "owner": "maya",
+            "note": "I lost my black bag with a red fox keychain near the library.",
+            "photo_id": null,
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Black bag"
+          }
+        },
+        "checked_count": 11,
+        "observations": [
+          {
+            "kind": "category",
+            "feature": "black shoulder bag",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-1",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "keychain",
+            "feature": "red fox keychain",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-2",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "silver zipper pull",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-3",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "silver front pocket zipper",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-4",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "black strap with silver D-ring hardware",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-5",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "color",
+            "feature": "red fox with white face and tail",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-6",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "other",
+            "feature": "black canvas material",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-7",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          }
+        ],
+        "historical": [],
+        "notice": {
+          "lost_id": "L-011",
+          "message_id": 4,
+          "sent": true
+        },
+        "attempts": 3,
+        "tools": 2,
+        "found_id": "F-014"
+      },
+      "events": [
+        {
+          "event": "Checked lost inventory",
+          "role": "inventory",
+          "detail": "11 open opposite report(s)",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Semantic fallback",
+          "role": "graph",
+          "detail": "Rules found no strong match in the available inventory",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Model request",
+          "role": "search",
+          "detail": "Attempt 1, liquid/lfm-3-1.7b:free",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Tool call",
+          "role": "search",
+          "detail": "find_lost_reports returned 11 record(s)",
+          "elapsed": 1.54
+        },
+        {
+          "event": "Photo requested",
+          "role": "search",
+          "detail": "P-walkthrough-find",
+          "elapsed": 1.54
+        },
+        {
+          "event": "Model request",
+          "role": "photo",
+          "detail": "Attempt 2, nvidia/nemotron-3.5-super-vl:free",
+          "elapsed": 1.54
+        },
+        {
+          "event": "Tool call",
+          "role": "photo",
+          "detail": "get_photo_crop",
+          "elapsed": 9.67
+        },
+        {
+          "event": "Model request",
+          "role": "photo",
+          "detail": "Attempt 3, nvidia/nemotron-3.5-super-vl:free",
+          "elapsed": 9.68
+        },
+        {
+          "event": "Observations ready",
+          "role": "photo",
+          "detail": "7 source-linked observations \u00b7 P-walkthrough-find",
+          "elapsed": 14.28
+        },
+        {
+          "event": "Photo evidence match",
+          "role": "graph",
+          "detail": "L-011 \u00b7 red fox keychain / red fox keychain",
+          "elapsed": 14.28
+        },
+        {
+          "event": "Memory saved",
+          "role": "graph",
+          "detail": "7 observations",
+          "elapsed": 14.3
+        },
+        {
+          "event": "Notice delivered",
+          "role": "desk",
+          "detail": "L-011",
+          "elapsed": 14.3
+        },
+        {
+          "event": "Investigation finished",
+          "role": "graph",
+          "detail": "Shortlist ready",
+          "elapsed": 14.32
+        }
+      ],
+      "conversations": [
+        {
+          "id": 5,
+          "owner": "leo",
+          "speaker": "desk",
+          "text": "F-014 \u00b7 Black bag. The desk will review possible matches for this find.",
+          "report_id": "F-014",
+          "photo_id": null,
+          "event_key": "walkthrough-find:ack",
+          "created_at": "2026-11-23 23:29:19"
+        },
+        {
+          "id": 4,
+          "owner": "maya",
+          "speaker": "desk",
+          "text": "We found a possible match for L-011. Please check with the lost-and-found desk.",
+          "report_id": "L-011",
+          "photo_id": null,
+          "event_key": "notice:F-014:L-011",
+          "created_at": "2026-11-23 23:29:19"
+        }
+      ],
+      "messages": {
+        "nina": [],
+        "omar": [],
+        "maya": [
+          {
+            "id": 1,
+            "owner": "maya",
+            "speaker": "student",
+            "text": "I lost my black bag with a red fox keychain near the library.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:intake",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 2,
+            "owner": "maya",
+            "speaker": "desk",
+            "text": "L-011 \u00b7 Black bag. The desk checked the inventory. There are no open found reports. No match yet. We'll message you here if a possible match turns up.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:ack",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 4,
+            "owner": "maya",
+            "speaker": "desk",
+            "text": "We found a possible match for L-011. Please check with the lost-and-found desk.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "notice:F-014:L-011",
+            "created_at": "2026-11-23 23:29:19"
+          }
+        ],
+        "eli": [],
+        "rosa": [],
+        "ishan": [],
+        "sara": [],
+        "leo": [
+          {
+            "id": 3,
+            "owner": "leo",
+            "speaker": "student",
+            "text": "I found this black bag near the library.",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "event_key": "walkthrough-find:intake",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 5,
+            "owner": "leo",
+            "speaker": "desk",
+            "text": "F-014 \u00b7 Black bag. The desk will review possible matches for this find.",
+            "report_id": "F-014",
+            "photo_id": null,
+            "event_key": "walkthrough-find:ack",
+            "created_at": "2026-11-23 23:29:19"
+          }
+        ],
+        "jules": [],
+        "ada": []
+      }
+    },
+    {
+      "label": "4 \u00b7 A new thread recalls the first photo",
+      "result": {
+        "report_id": "F-014",
+        "label": "Black bag",
+        "photo_id": "P-walkthrough-follow-up",
+        "thread_id": "walkthrough-follow-up",
+        "status": "Shortlist ready",
+        "detail": "",
+        "path": "rules",
+        "candidates": [
+          {
+            "report_id": "L-011",
+            "agreements": [
+              {
+                "lost_excerpt": "red fox keychain",
+                "lost_observation_id": null,
+                "found_excerpt": "red fox keychain",
+                "observation_id": "O-P-walkthrough-find-2"
+              }
+            ],
+            "conflicts": [],
+            "staff_decision": null
+          }
+        ],
+        "reports": {
+          "L-001": {
+            "id": "L-001",
+            "kind": "lost",
+            "owner": "nina",
+            "note": "Black backpack with a plain round red keyring, last seen near the library.",
+            "photo_id": "L-001-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Black backpack"
+          },
+          "L-002": {
+            "id": "L-002",
+            "kind": "lost",
+            "owner": "omar",
+            "note": "Sky-blue metal water bottle with a white moon sticker, left in the gym.",
+            "photo_id": "L-002-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Water bottle"
+          },
+          "L-003": {
+            "id": "L-003",
+            "kind": "lost",
+            "owner": "maya",
+            "note": "Folded yellow umbrella with a black curved handle, left by the lecture hall.",
+            "photo_id": "L-003-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Yellow umbrella"
+          },
+          "L-004": {
+            "id": "L-004",
+            "kind": "lost",
+            "owner": "eli",
+            "note": "White wireless earbuds case with a tiny front light, lost in the cafeteria.",
+            "photo_id": "L-004-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Earbuds case"
+          },
+          "L-005": {
+            "id": "L-005",
+            "kind": "lost",
+            "owner": "rosa",
+            "note": "Orange hardcover notebook with a green elastic band, left in room 204.",
+            "photo_id": "L-005-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Notebook"
+          },
+          "L-006": {
+            "id": "L-006",
+            "kind": "lost",
+            "owner": "ishan",
+            "note": "Dark green knit beanie with a folded cuff, last seen by the main entrance.",
+            "photo_id": "L-006-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Beanie"
+          },
+          "L-007": {
+            "id": "L-007",
+            "kind": "lost",
+            "owner": "sara",
+            "note": "Plum fabric pencil case with a silver zipper, left at the study tables.",
+            "photo_id": "L-007-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Pencil case"
+          },
+          "L-008": {
+            "id": "L-008",
+            "kind": "lost",
+            "owner": "leo",
+            "note": "Brown hardshell eyeglasses case, left in the campus shop.",
+            "photo_id": "L-008-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Unspecified item"
+          },
+          "L-009": {
+            "id": "L-009",
+            "kind": "lost",
+            "owner": "jules",
+            "note": "Turquoise calculator, left near the lab benches.",
+            "photo_id": "L-009-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Turquoise calculator"
+          },
+          "L-010": {
+            "id": "L-010",
+            "kind": "lost",
+            "owner": "ada",
+            "note": "Red insulated lunch bag with black mesh pockets, left in the cafeteria.",
+            "photo_id": "L-010-photo",
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Lunch bag"
+          },
+          "L-011": {
+            "id": "L-011",
+            "kind": "lost",
+            "owner": "maya",
+            "note": "I lost my black bag with a red fox keychain near the library.",
+            "photo_id": null,
+            "status": "open",
+            "created_at": "2026-11-23 23:29:05",
+            "label": "Black bag"
+          }
+        },
+        "checked_count": 11,
+        "observations": [],
+        "historical": [
+          {
+            "kind": "category",
+            "feature": "black shoulder bag",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-1",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "keychain",
+            "feature": "red fox keychain",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-2",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "silver zipper pull",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-3",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "silver front pocket zipper",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-4",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "mark",
+            "feature": "black strap with silver D-ring hardware",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-5",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "color",
+            "feature": "red fox with white face and tail",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-6",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "kind": "other",
+            "feature": "black canvas material",
+            "visibility": "visible",
+            "id": "O-P-walkthrough-find-7",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "created_at": "2026-11-23 23:29:05"
+          }
+        ],
+        "notice": {
+          "lost_id": "L-011",
+          "message_id": 4,
+          "sent": false
+        },
+        "attempts": 0,
+        "tools": 0,
+        "found_id": "F-014"
+      },
+      "events": [
+        {
+          "event": "Checked lost inventory",
+          "role": "inventory",
+          "detail": "11 open opposite report(s)",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Rules match",
+          "role": "inventory",
+          "detail": "L-011 \u00b7 red fox keychain / red fox keychain",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Notice already sent",
+          "role": "desk",
+          "detail": "L-011",
+          "elapsed": 0.01
+        },
+        {
+          "event": "Investigation finished",
+          "role": "graph",
+          "detail": "Shortlist ready",
+          "elapsed": 0.02
+        }
+      ],
+      "conversations": [
+        {
+          "id": 7,
+          "owner": "leo",
+          "speaker": "desk",
+          "text": "F-014 \u00b7 Black bag. The desk will review possible matches for this find.",
+          "report_id": "F-014",
+          "photo_id": null,
+          "event_key": "walkthrough-follow-up:ack",
+          "created_at": "2026-11-23 23:29:19"
+        },
+        {
+          "id": 4,
+          "owner": "maya",
+          "speaker": "desk",
+          "text": "We found a possible match for L-011. Please check with the lost-and-found desk.",
+          "report_id": "L-011",
+          "photo_id": null,
+          "event_key": "notice:F-014:L-011",
+          "created_at": "2026-11-23 23:29:19"
+        }
+      ],
+      "messages": {
+        "nina": [],
+        "omar": [],
+        "maya": [
+          {
+            "id": 1,
+            "owner": "maya",
+            "speaker": "student",
+            "text": "I lost my black bag with a red fox keychain near the library.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:intake",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 2,
+            "owner": "maya",
+            "speaker": "desk",
+            "text": "L-011 \u00b7 Black bag. The desk checked the inventory. There are no open found reports. No match yet. We'll message you here if a possible match turns up.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "walkthrough-loss:ack",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 4,
+            "owner": "maya",
+            "speaker": "desk",
+            "text": "We found a possible match for L-011. Please check with the lost-and-found desk.",
+            "report_id": "L-011",
+            "photo_id": null,
+            "event_key": "notice:F-014:L-011",
+            "created_at": "2026-11-23 23:29:19"
+          }
+        ],
+        "eli": [],
+        "rosa": [],
+        "ishan": [],
+        "sara": [],
+        "leo": [
+          {
+            "id": 3,
+            "owner": "leo",
+            "speaker": "student",
+            "text": "I found this black bag near the library.",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-find",
+            "event_key": "walkthrough-find:intake",
+            "created_at": "2026-11-23 23:29:05"
+          },
+          {
+            "id": 5,
+            "owner": "leo",
+            "speaker": "desk",
+            "text": "F-014 \u00b7 Black bag. The desk will review possible matches for this find.",
+            "report_id": "F-014",
+            "photo_id": null,
+            "event_key": "walkthrough-find:ack",
+            "created_at": "2026-11-23 23:29:19"
+          },
+          {
+            "id": 6,
+            "owner": "leo",
+            "speaker": "student",
+            "text": "New photo for F-014",
+            "report_id": "F-014",
+            "photo_id": "P-walkthrough-follow-up",
+            "event_key": "walkthrough-follow-up:intake",
+            "created_at": "2026-11-23 23:29:19"
+          },
+          {
+            "id": 7,
+            "owner": "leo",
+            "speaker": "desk",
+            "text": "F-014 \u00b7 Black bag. The desk will review possible matches for this find.",
+            "report_id": "F-014",
+            "photo_id": null,
+            "event_key": "walkthrough-follow-up:ack",
+            "created_at": "2026-11-23 23:29:19"
+          }
+        ],
+        "jules": [],
+        "ada": []
+      }
+    }
+  ]
+}

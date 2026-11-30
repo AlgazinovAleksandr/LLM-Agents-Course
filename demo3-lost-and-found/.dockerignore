@@ -1,0 +1,7 @@
+.env*
+!.env.example
+storage/
+.venv/
+__pycache__/
+.pytest_cache/
+tests/
